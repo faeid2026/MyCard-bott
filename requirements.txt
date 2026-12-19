@@ -1,2 +1,6 @@
-requests
-beautifulsoup4
+aiohttp>=3.9.1
+requests>=2.31.0
+pydantic>=2.5.0
+colorama>=0.4.6
+fake-useragent>=1.4.0
+tenacity>=8.2.0
